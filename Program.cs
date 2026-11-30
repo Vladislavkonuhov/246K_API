@@ -6,7 +6,8 @@ namespace _246K_API
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            builder.WebHost.UseUrls("http://172.16.0.13:5555");
+            builder.WebHost.UseUrls("http://localhost:5555");
+
             // Add services to the container.
 
             builder.Services.AddControllers();
